@@ -1,0 +1,184 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[margin=23mm,top=24mm,bottom=23mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,fontspec,unicode-math,booktabs,longtable,array,calc,xcolor,titlesec,fancyhdr,hyperref}
+\setmainfont{Noto Serif CJK SC}
+\setsansfont{Noto Sans CJK SC}
+\setmonofont{DejaVu Sans Mono}
+\setmathfont{Latin Modern Math}
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus 0.6pt
+\linespread{1.26}
+\setlength\parindent{0pt}
+\setlength\parskip{4pt plus 1pt}
+\setlength\emergencystretch{3em}
+\pagestyle{fancy}
+\definecolor{teal}{HTML}{08605F}
+\definecolor{ink}{HTML}{162C3F}
+\definecolor{muted}{HTML}{486875}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{muted}离散动力系统\quad / \quad 布尔路径}
+\fancyhead[R]{\small\sffamily\color{muted}证明审查稿}
+\fancyfoot[R]{\small\sffamily\color{teal}\thepage}
+\setcounter{secnumdepth}{0}
+\titleformat{\section}{\Huge\sffamily\bfseries\color{teal}}{}{0pt}{}
+\titleformat{\subsection}{\Large\sffamily\bfseries\color{teal}}{}{0pt}{}
+\titleformat{\subsubsection}{\large\sffamily\bfseries\color{teal}}{}{0pt}{}
+\newcommand{\tightlist}{\setlength\itemsep{0pt}\setlength\parskip{0pt}}
+\renewenvironment{quote}{\begin{list}{}{\setlength{\leftmargin}{1em}\setlength{\rightmargin}{1em}}\item\color{teal}\sffamily}{\end{list}}
+\begin{document}
+\color{ink}
+\section{四分之一下界的独立审查}\label{ux56dbux5206ux4e4bux4e00ux4e0bux754cux7684ux72ecux7acbux5ba1ux67e5}
+
+\textbf{结论　·　建议保留为经内部复核的构造性证明，提交外部审阅。}
+
+三轮共九份审查意见，没有报告致命反例，也没有留下需要新构造才能补上的缺口。原稿有一处会改变实际轨迹的错误，另有数处省略。修订本保留原门串设计，改正轨迹并补出缺失的推导。
+
+\begin{quote}
+最重要的更正是报警时第 9 号和第 10 号会同时停止发射。第 10
+号没有通往控制器的输出，接头又能承受剩余六个位置的任意子集，所以修正后原有停机论证仍能使用。
+\end{quote}
+
+\subsubsection{本次判断的范围}\label{ux672cux6b21ux5224ux65adux7684ux8303ux56f4}
+
+对全零初态、外侧恒零、同步且固定的二输入邻居门，审查的命题为存在严格递增的
+\(j_i\) 和长度 \(4j_i\) 的门串
+\(F_i\)，使其首次到达并永久保持全一的时间满足
+
+\[
+t(F_i)\ge 2^{j_i-o(j_i)},\qquad
+\alpha=\limsup_{N\to\infty}\frac{\log_2 m(N)}N\ge\frac14 .
+\]
+
+没有审查出匹配上界，也没有证明所有充分大长度都有同样下界。本文不主张小规模最优解与这里的构造属于同一机制。
+
+\subsubsection{独立性与分级}\label{ux72ecux7acbux6027ux4e0eux5206ux7ea7}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+轮次
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+输入与分工
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+第一轮 & 三份分项复核，分别检查右盘计数、布线、控制与装载。 \\
+第二轮 & 三份交叉复核，分别追踪指数损失、物理反馈和线路合成。 \\
+第三轮 &
+三个新会话独立读整合稿，未提供前两轮意见。其中两份可查有限接头程序，一份只读正文。 \\
+\end{longtable}
+
+前两轮针对同一冻结原稿。第三轮针对补订前的整合阅读本。最后的文字、推导和测试由协调者合并，未对最终排版稿重新做一轮盲审。所有审查会话使用同一模型，可能存在共同盲点。分级中
+P0 表示反例或致命矛盾，P1 表示需要新论证路线的缺口，P2
+表示现有构件可以补足的错误或省略，P3 表示文字或记号问题。
+
+\clearpage\subsection{1　真正影响轨迹的更正}\label{ux771fux6b63ux5f71ux54cdux8f68ux8ff9ux7684ux66f4ux6b63}
+
+\subsubsection{一次外部误差，两处实际缺发}\label{ux4e00ux6b21ux5916ux90e8ux8befux5deeux4e24ux5904ux5b9eux9645ux7f3aux53d1}
+
+用补位记号。以中央探测行为第 0 轮，监测位置集合为
+\(I=\{0,2,4,6,8,9,10\}\)。零盘使接头在第 44 拍少返回一次，第 45
+拍右臂内才出现差分。若臂长
+\(r=8Q-4\)，异常回到中心再折算到取样位置，时刻为
+
+\[
+45+2r=4(4Q+9)+1.
+\]
+
+第 4 轮地址 9 正常应发 1，上一轮为 0。缺发后历史变为
+00。原稿把此后时钟收到报警前的偏差范围写得过小。自动边 \(9\to10\)
+同轮生效，而 10 的健康轨迹在第 2 至 4 轮为 \(1,0,1\)。其输入异或和随 9
+的缺发从 1 变为 0，输出也变成 0。该轮实际监测字为 \(\{2,4,6,8\}\)。
+
+地址 10 无簇外后继。零盘上，逐槽枚举 \(I\setminus\{9\}\) 的 \(2^6\)
+种子集，第一格都按理想反射返回，最终复位。这使第 10
+号的额外死亡不会引发第二个反射端故障。冻结稿的 alarm.py
+指定了中心发射记录，不能用来证明自主发射的值。新增的 closed.py
+保留真实右臂和监测反馈，只对其余控制器输入采用既定奇偶和，得到上述两处缺发。
+
+\subsubsection{回声附近同样需要空白}\label{ux56deux58f0ux9644ux8fd1ux540cux6837ux9700ux8981ux7a7aux767d}
+
+三位盲审者均要求补出这一项。没有二幂边只能排除某些精确重合，仍可能有两针靠得太近，形成另一种有效指令。修订本第
+8 节先按真实门表算到第 29 槽复位，再从第 41
+槽起检查远回波。对密集点，比较网格内偏移与标签和。对稀疏点，按步长是否小于大层宽度
+\(H\)
+分类，投影到高图。唯一允许的同址相遇是孤立单针。最后单独检查相隔一轮和两轮的两种变字。
+
+\subsubsection{为什么仍能给出指数下界}\label{ux4e3aux4ec0ux4e48ux4ecdux80fdux7ed9ux51faux6307ux6570ux4e0bux754c}
+
+设
+\(D=wk\)，\(M=2^{30}\)，\(Q=Mw2^{\lfloor s/3\rfloor}\)，\(k=2^{s-1}\)。修订本给出独立于
+\(w\) 的禁用类计数。扣除干净辅助位后，可用计数位 \(d\) 满足
+
+\[
+D-d\le (1792M+87)k+8w^2+2w+O(\log D).
+\]
+
+控制程序不读计数值。每轮程序先加一，再按新值是否为零制备不同盘状态。未溢出时清盘指令没有一次生效。第
+\(2^d\)
+次执行时所有清盘指令生效，探测缺返，才触发关停。最后一次非零写入排除提前稳定。于是
+\(\log_2t(F)\ge d\)，而 \(N=4D+O(Q+w)\)。固定 \(w\) 先增大 \(s\)，再让
+\(w\) 增大，损失比例趋零。
+
+\clearpage\subsection{2　其余修订和复核方法}\label{ux5176ux4f59ux4feeux8ba2ux548cux590dux6838ux65b9ux6cd5}
+
+\subsubsection{证明中不可省略的限制}\label{ux8bc1ux660eux4e2dux4e0dux53efux7701ux7565ux7684ux9650ux5236}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{入口与冷启动。} 第 4
+  拍数据冷粒已经出现，但接头尚未复位。列出前 15 拍，从第 16
+  拍使用正常截面。临时点在装载时只作用于同轮目标，自由运行时没有活跃入边。
+\item
+  \textbf{计数与消元。} 线性路只在 \(K\le p<q<D\) 上使用。额外留下
+  \(O(\log D)\)
+  个干净位，避免误用仅在整个空间产生偶置换的门集。跨越目标的第二控制函数与实际所需的单坐标边分开证明。
+\item
+  \textbf{探测。} 未溢出时只有中央探测行的第 5 槽为 1。其它 19
+  行在检查窗口内为零。右臂的第 44 拍边界量与第 45 拍状态种子分开计时。
+\item
+  \textbf{发令与跨缝。} 高层进位必须计入。跨缝广播用实轴提升层号判模
+  14。任意输入和拆为合法分量，分别传输，到接收点才异或。与门第二级所用原输入的总延迟为
+  13 轮。选址前固定延迟及两种跨缝版本，选址后只选支路与填常数。
+\item
+  \textbf{全链停机。}
+  对可能有环的密集端点，连续两轮按同轮下三角次序归零。切断时钟和状态回边后余图无环。仅证明盘已清空仍不足以推出全链停机。
+\end{itemize}
+
+\subsubsection{新增六项可复核检查}\label{ux65b0ux589eux516dux9879ux53efux590dux6838ux68c0ux67e5}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+脚本
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+检查对象与观察结果
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+cold\_disk.py &
+五种启动偏移。按原变量真值表从全零运行，装载结束后的指定写入均命中。 \\
+erase.py & 三种盘长、每种两类初态。同样 16 对双针，待清盘组写入 16
+次后全一，对照组无写入。 \\
+closed.py & 四个 \(Q\) 值均只发生一次右输入差异，9 和 10
+随后一起缺发。 \\
+broadcast.py & 三个含跨缝的布线片段，每个 2851 个节点、6188
+条边。实际诱导边与预期一致。 \\
+clock.py & 105069
+个节点，含装载点。正常组逐点一致，单次时钟缺发组最终连续两轮全零。 \\
+algebra.py & 三组缩小参数。检验消元项与双向可达性，最大一组覆盖 143875
+个中间位。 \\
+\end{longtable}
+
+这些检查各有边界。清盘测试预置盘状态，时钟测试主动抑制一次输出，广播只取部分信道，代数测试不展开全部合成字。没有生成天文尺度的完整门串，亦无形式化证明。验证包保留原稿、第三轮输入、九份意见和复跑日志，便于外部审稿人先独立核查第
+6 至 11 节的合成，再对照修订记录。
+\end{document}

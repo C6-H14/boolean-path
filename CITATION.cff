@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "引用本研究时请注明作者及所用版本。"
+title: "同步布尔路径的四分之一下界"
+type: software
+authors:
+  - family-names: 钟
+    given-names: 启帆
+    affiliation: 中国科学技术大学
+    email: zqfc6h14@mail.ustc.edu.cn
+repository-code: "https://github.com/C6-H14/boolean-path"

@@ -1,0 +1,76 @@
+Python 3.12.16
+
+ frozen/packets.py d736a5e4e2128c3c809ed105b28e9b1bf241b03c1dfd50c0b76ebf6233e3d6b5
+physical packet checks passed
+20-row & small relay checks passed
+first two late alarm rows passed
+
+ frozen/phys.py f71770588bc5df35b01498572b7513ac7991f055e5b49c72beeb9eea3b98069c
+3 [3, 24] 4
+7 [3, 40] 64
+13 [3, 64] 4096
+21 [3, 96] 1048576
+8DD9DD999D9DD8B
+
+ frozen/alarm.py 9d55b22364a22fcaa3b85df0987d6de845ba0dc3c359cb29317ea1ec1797325a
+128 right-input flip [7405] tap corrections 8
+256 right-input flip [14573] tap corrections 9
+512 right-input flip [28909] tap corrections 10
+1024 right-input flip [57581] tap corrections 11
+
+ frozen/one_sided.py b0dddd5c93df7a5a72c4879c031b8c9c9b56f8ea83bae8c20530d7a9d282236f
+Q 512 old history ([1, 1], [1, 1]) true gates/first zero 21517 14348 aligned 21520 14351
+Q 512 old history ([0, 1], [1, 1]) true gates/first zero 21517 14348 aligned 21520 14351
+Q 512 old history ([1, 0], [1, 0]) true gates/first zero 21517 13836 aligned 21520 13839
+Q 512 old history ([0, 0], [0, 0]) true gates/first zero 21517 5132 aligned 21520 5135
+
+ frozen/routecheck.py c922ceee7340e70a12f786a42dc77a344cb9fa78d909c5adc02d64f540517efd
+0 273 66374 no unintended edges
+1 232 49883 no unintended edges
+2 217 47502 no unintended edges
+
+ frozen/late.py bb8c7e8cba68852f90d2a6cec449444b2b915e1b3eb040597bbd7c3d8959ad94
+8 1099511627776 9903520314283042199192993792 2048 late gate and guard checks passed
+64 1099511627776 9903520314283042199192993792 16384 late gate and guard checks passed
+512 1099511627776 9903520314283042199192993792 131072 late gate and guard checks passed
+
+ frozen/streams.py 7b49e7d30b97f5d4f73eb32972c6d5586ab28f09187fd8b05f91fc54043c2905
+E AND, arbitrary-stream coding, shutdown windows and first mismatches passed
+
+ tests/closed.py cf9f0f692c9c7da5c07e2a04187ac5a387bd10f5438c0b77b1e2bf9e62060ca3
+128 right differences [(14, 9)] first center changes [(14, 9, 0), (14, 10, 0), (16, 9, 0), (16, 10, 0)]
+256 right differences [(14, 9)] first center changes [(14, 9, 0), (14, 10, 0), (16, 9, 0), (16, 10, 0)]
+512 right differences [(14, 9)] first center changes [(14, 9, 0), (14, 10, 0), (16, 9, 0), (16, 10, 0)]
+1024 right differences [(14, 9)] first center changes [(14, 9, 0), (14, 10, 0), (16, 9, 0), (16, 10, 0)]
+
+ tests/cold_disk.py 414808077dee0a43048f8788dd34651f184c5405f0542402d12d4873b5e93b38
+N 37793 Q 512 shift 0 first free 3839 disk writes [4069] checked until slot 5374
+N 37797 Q 512 shift 1 first free 3840 disk writes [4070] checked until slot 5375
+N 37905 Q 512 shift 28 first free 3867 disk writes [4097] checked until slot 5402
+N 37917 Q 512 shift 31 first free 3870 disk writes [4100] checked until slot 5405
+N 38045 Q 512 shift 63 first free 3902 disk writes [4132] checked until slot 5437
+
+ tests/erase.py 393909e04e49509e8b4f34072c0d4246be62a44811c6119a2d0259a02c93d437
+w 128 k 8 n 1087 command pairs 16 writes 16 physical all ones True
+w 128 k 8 n 1087 command pairs 16 writes 0 physical all ones False
+w 256 k 8 n 2175 command pairs 16 writes 16 physical all ones True
+w 256 k 8 n 2175 command pairs 16 writes 0 physical all ones False
+w 512 k 8 n 4351 command pairs 16 writes 16 physical all ones True
+w 512 k 8 n 4351 command pairs 16 writes 0 physical all ones False
+
+ tests/broadcast.py 333524f6073284e0b23ecb4c79b7988cccf38fdd319c2fb4882b8c606d718604
+lifted first layer -18 vertices 2851 edges 6188 all induced
+lifted first layer 6 vertices 2851 edges 6188 all induced
+lifted first layer 98 vertices 2851 edges 6188 all induced
+
+ tests/clock.py 2d821023ee2946546d14e8a59e33e6f9f21879d8244eb2f2b67313c79d583849
+High nodes 35023 arcs 35025 wraps [8, 8, 3, 11]
+Induced graph 105069 nodes 105071 edges, address bits 978
+alarm False first clock & register changes None None live at end 21797
+alarm True first clock & register changes 1 4 live at end 0
+
+ tests/algebra.py fbdb34c5bc35f99245c7c84e60e0c975deb74cf32962d0eb987768177d438318
+w 32 D 16384 variable elimination terms 216069 middle vertices reached both ways 8323
+w 64 D 65536 variable elimination terms 1035377 middle vertices reached both ways 35075
+w 128 D 262144 variable elimination terms 4743677 middle vertices reached both ways 143875
+ALL CHECKS PASSED
