@@ -1,7 +1,8 @@
 cff-version: 1.2.0
 message: "引用本研究时请注明作者及所用版本。"
-title: "同步布尔路径的四分之一下界"
-type: software
+title: "同步布尔路径的半指数停时构造"
+type: generic
+version: "R2"
 authors:
   - family-names: 钟
     given-names: 启帆
