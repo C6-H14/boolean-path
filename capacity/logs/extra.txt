@@ -1,0 +1,5 @@
+direct original gates, arm ratio 4 passed
+direct original gates, arm ratio 8 passed
+direct original gates, arm ratio 16 passed
+direct original gates, arm ratio 32 passed
+diagonal compression transitions checked: 3378744

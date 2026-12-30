@@ -1,0 +1,88 @@
+D 4 N 109 tested 16
+D 8 N 213 tested 256
+D 16 N 421 tested 20
+D 32 N 837 tested 20
+D 64 N 1669 tested 20
+D 128 N 3333 tested 20
+D 256 N 6661 tested 20
+q 16 exact third-site flip and off-parity history passed
+q 32 exact third-site flip and off-parity history passed
+q 64 exact third-site flip and off-parity history passed
+q 128 exact third-site flip and off-parity history passed
+q 256 exact third-site flip and off-parity history passed
+clock, mask synthesis, delayed AND, shutdown: 256 sequences passed
+16 added paths in dense graphs, six-type induced pipeline: passed
+sentinel serialization and binary carry through 11 bits: passed
+serial 1 bits: normal and early clear rounds 195 75
+serial 2 bits: normal and early clear rounds 643 139
+serial 3 bits: normal and early clear rounds 1731 203
+serial 4 bits: normal and early clear rounds 4355 267
+serial 5 bits: normal and early clear rounds 10563 331
+serial 6 bits: normal and early clear rounds 24963 395
+serial 7 bits: normal and early clear rounds 57795 459
+serial 8 bits: normal and early clear rounds 131587 523
+nilpotent and reflection check 2..512 passed
+mixed endpoints, all 16 gate pairs passed
+semigroup 1 3 bound 6
+semigroup 2 21 bound 48
+semigroup 3 439 bound 1152
+broadcast symbols 2 data words 2 total initial states 8
+broadcast symbols 3 data words 8 total initial states 60
+broadcast symbols 4 data words 64 total initial states 601
+broadcast symbols 5 data words 1024 total initial states 9077
+broadcast symbols 6 data words 32768 total initial states 347251
+hierarchical selection: 76 data bits tested
+example D, N, C-time, F-time 128 3333 3461 2333
+w 11111010000000101001011010011101101101110100101101001000111111101110110000111001001110011111000000010100011011100110110011001000
+direct original gates, arm ratio 4 passed
+direct original gates, arm ratio 8 passed
+direct original gates, arm ratio 16 passed
+direct original gates, arm ratio 32 passed
+diagonal compression transitions checked: 3378744
+certificate accepted: 20931 layers, 20975 edges. Clock masks correct.
+all short arms N=3..21, rejected gate/phase choices: 896 checkerboard states: 419128
+J,q,V,periods,first global stop signal,full zero (macrosteps) 2 4 205 [16, 14] 593 602 tested 602
+J,q,V,periods,first global stop signal,full zero (macrosteps) 3 4 312 [16, 14, 12] 1490 1502 tested 1502
+J,q,V,periods,first global stop signal,full zero (macrosteps) 4 4 418 [16, 14, 12, 10] 6867 6879 tested 6879
+J,q,V,periods,first global stop signal,full zero (macrosteps) 5 8 632 [256, 252, 248, 244, 240] 1219924081 None tested 8999
+k h J q nodes 2 1 2 4 996 event 636 shutdown [638, 1027] all zero 1056 last tested 1056
+k h J q nodes 2 2 3 4 1534 event 1534 shutdown [1536, 2050, 2051] all zero 2080 last tested 2080
+k h J q nodes 2 2 4 4 2062 event 6910 shutdown [6912, 7170, 7171, 7174] all zero 7203 last tested 7203
+k h J q nodes 3 1 3 4 1530 event 1532 shutdown [1534, 2051, 2051] all zero 2080 last tested 2080
+k h J q nodes 3 2 4 4 2062 event 6910 shutdown [6912, 7170, 7170, 7171] all zero 7200 last tested 7200
+k h J q nodes 2 3 7 8 3831 event 2087286407324 shutdown [None, None, None, None, None, None, None] all zero None last tested 5999
+k J q N fanout predicted first cut, all cuts, checked through physical tick: 2 2 4 1012 2 13822 [[13822, 14207], [14342, 14343]] 14401
+k J q N fanout predicted first cut, all cuts, checked through physical tick: 2 3 8 1626 2 143950790970 [[None, None], [None, None], [None, None]] 17999
+k J q N fanout predicted first cut, all cuts, checked through physical tick: 3 3 8 1622 3 143950790966 [[None, None], [None, None], [None, None]] 17999
+phase collisions and full shutdown, number of divisor pairs: 49
+P=1024 cap=4096 rule=14 remaining=146152/1048576 including cutoff=141401
+P=1024 cap=4096 rule=8 remaining=60104/1048576 including cutoff=56081
+P=1024 cap=4096 rule=2 remaining=60347/1048576 including cutoff=56514
+base certificate (20931, 20975)
+verified every edge: 16429 addresses: 16387 q: 4194304 N: 218103813
+U 4 n 4 checked
+base certificate (20931, 20975)
+verified every edge: 25514 addresses: 25472 q: 16777216 N: 872415237
+U 16 n 10 checked
+base certificate (20931, 20975)
+verified every edge: 61854 addresses: 61812 q: 67108864 N: 3489660933
+U 64 n 34 checked
+base certificate (20931, 20975)
+verified every edge: 207214 addresses: 207172 q: 268435456 N: 13958643717
+U 256 n 130 checked
+n=4 early=0 N=218103813 cut=4100 zero_pair=4356 last_index=18265944468 derived_T=73206384213
+n=4 early=1 N=218103813 cut=12 zero_pair=268 last_index=1119629716 derived_T=4621125205
+verified every edge: 16322 addresses: 16280 q: 2097152 N: 109051909
+N 109051909 runs 60941 nonzero stored positions 20328 both gate strings decoded correctly
+n=4 early=0 N=109051909 cut=4100 zero_pair=4356 last_index=9133045771 derived_T=36603486257
+n=4 early=1 N=109051909 cut=12 zero_pair=268 last_index=559888395 derived_T=2310856753
+physical N=109051909 q=2097152 nonempty+switch=16280 retained edges=16322
+gate3=C last=9133045771 T=36603486257
+gate3=F last=559888395 T=2310856753
+verified every edge: 22291 addresses: 22249 q: 8388608 N: 436207621
+N 436207621 runs 83059 nonzero stored positions 27713 both gate strings decoded correctly
+n=8 early=0 N=436207621 cut=131076 zero_pair=131588 last_index=1103831557100 derived_T=4415611441077
+n=8 early=1 N=436207621 cut=12 zero_pair=524 last_index=4387038188 derived_T=17833365429
+physical N=436207621 q=8388608 nonempty+switch=22249 retained edges=22291
+gate3=C last=1103831557100 T=4415611441077
+gate3=F last=4387038188 T=17833365429

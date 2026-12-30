@@ -1,0 +1,16 @@
+tower 4 1 initial 72 periods 42 64 mix False
+B 4 N 107 M 1 mix False full True limit 5838
+T=294 cut=232 first=230 count=1 last=230
+tower 4 1 initial 72 periods 42 64 mix True
+B 4 N 107 M 1 mix True full True limit 8443
+T=2934 cut=2837 first=230 count=53 last=2835
+tower 8 1 initial 2060 periods 1042 2048 mix False
+B 8 N 131 M 1 mix False full True limit 20950
+T=8246 cut=6208 first=6206 count=1 last=6206
+tower 8 1 initial 2060 periods 1042 2048 mix True
+B 8 N 131 M 1 mix True full True limit 2152883
+T=2140253 cut=2138141 first=6206 count=1545 last=2138139
+tower 16 1 initial 1048596 periods 524322 1048576 mix False
+B 16 N 179 M 1 mix False full True limit 7349094
+T=4194377 cut=3145840 first=3145838 count=1 last=3145838
+prefix 8 2 4241 10500 OK

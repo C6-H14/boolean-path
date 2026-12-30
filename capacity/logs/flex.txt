@@ -1,0 +1,5 @@
+q,M,a,R,N,seed,cycles,artificial request 64 384 4 128 3358 897 3 False ok
+q,M,a,R,N,seed,cycles,artificial request 65 862 8 342 4433 915 3 True ok
+q,M,a,R,N,seed,cycles,artificial request 64 900 12 132 4390 897 4 False ok
+q,M,a,R,N,seed,cycles,artificial request 67 1740 20 400 6193 939 3 True ok
+q,M,a,R,N,seed,cycles,artificial request 97 2936 28 220 8645 1299 2 False ok

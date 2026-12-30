@@ -1,0 +1,7 @@
+nested 1200 [64] N 4543 duration 5228 first 1598 fire False cut False OK
+nested 1552 [64] N 5684 duration 6636 first 1950 fire True cut False OK
+nested 1900 [64] N 6902 duration 9928 first 2298 fire False cut True OK
+nested 1400 [65] N 5212 duration 7433 first 1803 fire False cut False OK
+nested 25312 [1200, 64] N 56655 duration 106485 first 30519 fire False cut False OK
+nested 36280 [1552, 64] N 79906 duration 188045 first 42895 fire True cut False OK
+nested 36280 [1552, 64] N 79906 duration 188045 first 42895 fire False cut True OK

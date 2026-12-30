@@ -1,0 +1,9 @@
+5 max formal word bit length 3
+9 max formal word bit length 9
+13 max formal word bit length 10
+17 max formal word bit length 13
+257 max formal word bit length 28
+513 max formal word bit length 32
+769 max formal word bit length 32
+1025 max formal word bit length 35
+2049 max formal word bit length 39

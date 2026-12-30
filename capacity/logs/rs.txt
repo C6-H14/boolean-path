@@ -1,0 +1,15 @@
+P=64 cap=4096 rule=14 remaining=632/4096 including cutoff=145
+P=64 cap=4096 rule=8 remaining=260/4096 including cutoff=15
+P=64 cap=4096 rule=2 remaining=286/4096 including cutoff=14
+P=128 cap=4096 rule=14 remaining=2326/16384 including cutoff=1357
+P=128 cap=4096 rule=8 remaining=954/16384 including cutoff=347
+P=128 cap=4096 rule=2 remaining=1016/16384 including cutoff=328
+P=256 cap=4096 rule=14 remaining=9182/65536 including cutoff=7753
+P=256 cap=4096 rule=8 remaining=3760/65536 including cutoff=2619
+P=256 cap=4096 rule=2 remaining=3868/65536 including cutoff=2667
+P=512 cap=4096 rule=14 remaining=36602/262144 including cutoff=34113
+P=512 cap=4096 rule=8 remaining=15028/262144 including cutoff=12889
+P=512 cap=4096 rule=2 remaining=15210/262144 including cutoff=13121
+P=1024 cap=4096 rule=14 remaining=146152/1048576 including cutoff=141401
+P=1024 cap=4096 rule=8 remaining=60104/1048576 including cutoff=56081
+P=1024 cap=4096 rule=2 remaining=60347/1048576 including cutoff=56514

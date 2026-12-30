@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "引用本研究时请注明作者及所用版本。"
+title: "布尔路径的停时与容量损失"
+type: generic
+version: "2026-12-30"
+authors:
+  - family-names: 钟
+    given-names: 启帆
+    affiliation: 中国科学技术大学
+    email: zqfc6h14@mail.ustc.edu.cn
+repository-code: "https://github.com/C6-H14/boolean-path"

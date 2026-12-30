@@ -1,0 +1,6 @@
+m,Q,W,positions,pulses/phase,slots,ranks 13 511 2 53 993 1949979 [26, 13, 0]
+calendar-class-sha256 9832f9ae286cc0eebcd733c5be05d72744f5de4e36ab06ac9f1ab6d5ea198722
+m,Q,W,positions,pulses/phase,slots,ranks 13 511 4 107 993 7795823 [52, 39, 26, 13, 0]
+calendar-class-sha256 9832f9ae286cc0eebcd733c5be05d72744f5de4e36ab06ac9f1ab6d5ea198722
+m,Q,W,positions,pulses/phase,slots,ranks 13 511 8 215 993 31175103 [104, 91, 78, 65, 52, 39, 26, 13, 0]
+calendar-class-sha256 9832f9ae286cc0eebcd733c5be05d72744f5de4e36ab06ac9f1ab6d5ea198722

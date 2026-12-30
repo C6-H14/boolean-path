@@ -1,0 +1,6 @@
+B 3 N 87 M 12 mix False full True limit 348518
+T=196670 cut=147512 first=147510 count=1 last=147510
+B 3 N 87 M 12 mix True full True limit 201773415
+T=201621602 cut=201572409 first=147510 count=6146 last=201572407
+B 4 N 111 M 20 mix True full False limit 41943104
+prefix passed

@@ -1,0 +1,5 @@
+N,D,M,q,non-affine(sep/mix) 60000 7600 28084 [64] 101 102
+N,D,M,q,non-affine(sep/mix) 60000 10000 27484 [64] 131 132
+N,D,M,q,non-affine(sep/mix) 60000 14000 26484 [64] 136 137
+log N,D,q,slack 2030 16000 [2019, 64] 3610
+log N,D,q,slack 2030 250000 [2019] 115015

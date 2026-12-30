@@ -1,0 +1,25 @@
+q,d 4 8 N 129 special 37 same-color [('join', 88, 86)]
+q,d 8 8 N 145 special 37 same-color [('join', 96, 94)]
+q,d 8 16 N 193 special 37 same-color [('join', 144, 142)]
+q,d 16 8 N 177 special 37 same-color [('join', 112, 110)]
+q,d 16 16 N 225 special 37 same-color [('join', 160, 158)]
+q,d 16 32 N 321 special 37 same-color [('join', 256, 254)]
+q,d 32 8 N 241 special 37 same-color [('join', 144, 142)]
+q,d 32 16 N 289 special 37 same-color [('join', 192, 190)]
+q,d 32 32 N 385 special 37 same-color [('join', 288, 286)]
+q,d 32 64 N 577 special 37 same-color [('join', 480, 478)]
+q,d 64 8 N 369 special 37 same-color [('join', 208, 206)]
+q,d 64 16 N 417 special 37 same-color [('join', 256, 254)]
+q,d 64 32 N 513 special 37 same-color [('join', 352, 350)]
+q,d 64 64 N 705 special 37 same-color [('join', 544, 542)]
+q,d 64 128 N 1089 special 37 same-color [('join', 928, 926)]
+q,d 128 8 N 625 special 37 same-color [('join', 336, 334)]
+q,d 128 16 N 673 special 37 same-color [('join', 384, 382)]
+q,d 128 32 N 769 special 37 same-color [('join', 480, 478)]
+q,d 128 64 N 961 special 37 same-color [('join', 672, 670)]
+q,d 128 128 N 1345 special 37 same-color [('join', 1056, 1054)]
+q,d 128 256 N 2113 special 37 same-color [('join', 1824, 1822)]
+B 4 N 129 M 16 mix False full True limit 2103641
+T=1048673 cut=1048615 first=1048613 count=1 last=1048613
+B 4 N 129 M 16 mix True full True limit 8592038233
+T=8591507553 cut=8590983207 first=1048613 count=32769 last=8590983205

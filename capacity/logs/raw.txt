@@ -1,0 +1,5 @@
+N=107 first all ones=294 fixed, degree <=2
+N=107 first all ones=2934 fixed, degree <=2
+N=131 first all ones=8246 fixed, degree <=2
+N=131 first all ones=2140253 fixed, degree <=2
+N=179 first all ones=4194377 fixed, degree <=2

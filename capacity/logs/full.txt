@@ -1,0 +1,50 @@
+D 4 N 109 tested 16
+D 8 N 213 tested 256
+D 16 N 421 tested 20
+D 32 N 837 tested 20
+D 64 N 1669 tested 20
+D 128 N 3333 tested 20
+D 256 N 6661 tested 20
+q 16 exact third-site flip and off-parity history passed
+q 32 exact third-site flip and off-parity history passed
+q 64 exact third-site flip and off-parity history passed
+q 128 exact third-site flip and off-parity history passed
+q 256 exact third-site flip and off-parity history passed
+clock, mask synthesis, delayed AND, shutdown: 256 sequences passed
+16 added paths in dense graphs, six-type induced pipeline: passed
+sentinel serialization and binary carry through 11 bits: passed
+serial 1 bits: normal and early clear rounds 195 75
+serial 2 bits: normal and early clear rounds 643 139
+serial 3 bits: normal and early clear rounds 1731 203
+serial 4 bits: normal and early clear rounds 4355 267
+serial 5 bits: normal and early clear rounds 10563 331
+serial 6 bits: normal and early clear rounds 24963 395
+serial 7 bits: normal and early clear rounds 57795 459
+serial 8 bits: normal and early clear rounds 131587 523
+nilpotent and reflection check 2..512 passed
+mixed endpoints, all 16 gate pairs passed
+semigroup 1 3 bound 6
+semigroup 2 21 bound 48
+semigroup 3 439 bound 1152
+broadcast symbols 2 data words 2 total initial states 8
+broadcast symbols 3 data words 8 total initial states 60
+broadcast symbols 4 data words 64 total initial states 601
+broadcast symbols 5 data words 1024 total initial states 9077
+broadcast symbols 6 data words 32768 total initial states 347251
+hierarchical selection: 76 data bits tested
+example D, N, C-time, F-time 128 3333 3461 2333
+w 11111010000000101001011010011101101101110100101101001000111111101110110000111001001110011111000000010100011011100110110011001000
+verified every edge: 16322 addresses: 16280 q: 2097152 N: 109051909
+N 109051909 runs 60941 nonzero stored positions 20328 both gate strings decoded correctly
+n=4 early=0 N=109051909 cut=4100 zero_pair=4356 last_index=9133045771 derived_T=36603486257
+n=4 early=1 N=109051909 cut=12 zero_pair=268 last_index=559888395 derived_T=2310856753
+physical N=109051909 q=2097152 nonempty+switch=16280 retained edges=16322
+gate3=C last=9133045771 T=36603486257
+gate3=F last=559888395 T=2310856753
+verified every edge: 22291 addresses: 22249 q: 8388608 N: 436207621
+N 436207621 runs 83059 nonzero stored positions 27713 both gate strings decoded correctly
+n=8 early=0 N=436207621 cut=131076 zero_pair=131588 last_index=1103831557100 derived_T=4415611441077
+n=8 early=1 N=436207621 cut=12 zero_pair=524 last_index=4387038188 derived_T=17833365429
+physical N=436207621 q=8388608 nonempty+switch=22249 retained edges=22291
+gate3=C last=1103831557100 T=4415611441077
+gate3=F last=4387038188 T=17833365429
